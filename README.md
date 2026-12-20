@@ -4,7 +4,6 @@
 
 I build practical web experiences and WordPress tools that make complex work feel simple.
 
-**ما کارهای پیچیده رو آسون می‌کنیم.**
 
 [🌐 Senator Web](https://wp.senatorweb.de/) · [🧩 WordPress plugins](https://github.com/paizanyousef-create?tab=repositories)
 
